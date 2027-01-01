@@ -17,6 +17,7 @@ const PERSON_ID = "https://silronomu.com/#person";
 const ORG_ID = "https://xn--2q1bm94d.com/#organization";
 const EDU_ORG_ID = `${SITE_URL}/#organization`;
 const OFFICIAL_SITE_URL = "https://xn--2q1bm94d.com/";
+const BING_VERIFICATION = process.env.NEXT_PUBLIC_BING_VERIFICATION?.trim();
 
 export const metadata: Metadata = {
   title: {
@@ -55,6 +56,7 @@ export const metadata: Metadata = {
         "b14dc4d237c8ed03a4d32fed0bc1af1d6ee68b99",
         "1406484335ed2b778e095331ae01dd17e26894d6",
       ],
+      ...(BING_VERIFICATION ? { "msvalidate.01": BING_VERIFICATION } : {}),
     },
   },
   robots: {
