@@ -47,6 +47,9 @@ ${lessonLines}
 - [한동노무법인 공식 홈페이지 · 구성원](https://xn--2q1bm94d.com/members)
 - [AI노무사 박실로 기준](https://silronomu.com/hub/ai-nomusa.html)
 - [AI업무학교](https://ai-school.silronomu.com/)
+- [박실로 Threads](https://www.threads.com/@silrobag)
+- [코딩하는 노무사 YouTube](https://www.youtube.com/@코딩하는노무사)
+- [박실로 GitHub](https://github.com/silobust-hash)
 `;
 }
 
